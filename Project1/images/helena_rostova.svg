@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1C2541" />
+      <stop offset="100%" stop-color="#0B132B" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3E5AB" />
+      <stop offset="100%" stop-color="#D4AF37" />
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FDF0E6" />
+      <stop offset="100%" stop-color="#F9D3C2" />
+    </linearGradient>
+    <linearGradient id="hairGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Rect -->
+  <rect width="100%" height="100%" rx="16" fill="url(#bgGrad)"/>
+  
+  <!-- Decorative Rings -->
+  <circle cx="150" cy="150" r="130" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.2"/>
+  <circle cx="150" cy="150" r="115" fill="none" stroke="url(#goldGrad)" stroke-width="1" stroke-dasharray="6,4" opacity="0.15"/>
+  <circle cx="150" cy="150" r="95" fill="none" stroke="url(#goldGrad)" stroke-width="0.5" opacity="0.1"/>
+
+  <g id="teacherAvatar">
+    <!-- Hair back -->
+    <path d="M100,140 C85,160 85,210 95,220 C105,230 115,210 115,190 Z" fill="url(#hairGrad)"/>
+    <path d="M200,140 C215,160 215,210 205,220 C195,230 185,210 185,190 Z" fill="url(#hairGrad)"/>
+
+    <!-- Shoulders / Lab Coat -->
+    <path d="M70,260 C70,210 110,195 150,195 C190,195 230,210 230,260 L230,300 L70,300 Z" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Lab Coat Collar Fold Right -->
+    <path d="M150,195 L180,245 L205,245 L185,195 Z" fill="#E2E8F0"/>
+    <!-- Lab Coat Collar Fold Left -->
+    <path d="M150,195 L120,245 L95,245 L115,195 Z" fill="#E2E8F0"/>
+
+    <!-- Inner Shirt / Navy V-neck -->
+    <path d="M125,195 L150,225 L175,195 Z" fill="#1E3A8A"/>
+    <!-- Gold Necklace / Chain -->
+    <path d="M132,195 Q150,212 168,195" fill="none" stroke="url(#goldGrad)" stroke-width="2.5"/>
+    <rect x="147" y="208" width="6" height="6" fill="url(#goldGrad)" transform="rotate(45 150 211)"/>
+
+    <!-- Neck -->
+    <path d="M135,160 L165,160 L162,200 L138,200 Z" fill="url(#skinGrad)"/>
+    <path d="M135,190 Q150,198 165,190" fill="none" stroke="#F1A78B" stroke-width="1.5" opacity="0.5"/>
+
+    <!-- Face/Head -->
+    <path d="M110,130 C110,85 125,80 150,80 C175,80 190,85 190,130 C190,175 175,182 150,182 C125,182 110,175 110,130 Z" fill="url(#skinGrad)"/>
+
+    <!-- Hair Front (Bob Cut) -->
+    <path d="M106,120 C106,75 120,68 150,68 C180,68 194,75 194,120 C194,130 198,145 190,155 C185,162 178,135 178,125 C178,95 122,95 122,125 C122,135 115,162 110,155 C102,145 106,130 106,120 Z" fill="url(#hairGrad)"/>
+
+    <!-- Eyebrows -->
+    <path d="M125,120 Q135,116 142,120" fill="none" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+    <path d="M175,120 Q165,116 158,120" fill="none" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Eyes (Blue) -->
+    <ellipse cx="134" cy="128" rx="4" ry="4" fill="#0F172A"/>
+    <ellipse cx="166" cy="128" rx="4" ry="4" fill="#0F172A"/>
+    <circle cx="132.5" cy="126.5" r="1.2" fill="#FFFFFF"/>
+    <circle cx="164.5" cy="126.5" r="1.2" fill="#FFFFFF"/>
+
+    <!-- Gold Spectacles -->
+    <circle cx="134" cy="128" r="12" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+    <circle cx="166" cy="128" r="12" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+    <path d="M146,128 L154,128" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+    <path d="M122,128 L114,125" fill="none" stroke="url(#goldGrad)" stroke-width="1.5"/>
+    <path d="M178,128 L186,125" fill="none" stroke="url(#goldGrad)" stroke-width="1.5"/>
+
+    <!-- Nose -->
+    <path d="M150,126 L148,144 L152,144 Z" fill="#F4A285" opacity="0.7"/>
+
+    <!-- Lips / Smile -->
+    <path d="M138,158 Q150,170 162,158" fill="none" stroke="#B91C1C" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M137,158 Q150,162 163,158" fill="none" stroke="#F9D3C2" stroke-width="1"/>
+  </g>
+</svg>
